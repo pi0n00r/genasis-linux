@@ -1,4 +1,8 @@
 // SPDX-License-Identifier: GPL-2.0
+// AI-NOTICE:Schema-Version=0.1
+// AI-NOTICE:License=GPL-2.0-only
+// AI-NOTICE:Project=genasis
+// AI-NOTICE:Repository=https://github.com/pi0n00r/genasis-linux
 /*
  * NVMe over Fabrics TCP target.
  * Copyright (c) 2018 Lightbits Labs. All rights reserved.
@@ -26,8 +30,8 @@
 #define NVMET_TCP_DEF_INLINE_DATA_SIZE	(4 * PAGE_SIZE)
 
 /* Assume mpsmin == device_page_size == 4KB */
-#define NVMET_TCP_MAX_MDTS		8
-#define NVMET_TCP_MAXH2CDATA		0x400000 /* 16M arbitrary limit */
+#define NVMET_TCP_MAX_MDTS		10
+#define NVMET_TCP_MAXH2CDATA		0x400000 /* 4 MiB limit */
 #define NVMET_TCP_BACKLOG 128
 
 static int param_store_val(const char *str, int *val, int min, int max)
